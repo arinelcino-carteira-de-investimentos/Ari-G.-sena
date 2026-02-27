@@ -1,0 +1,7 @@
+{
+  "name": "SAV-ETHECNC",
+  "description": "Sistema de Automação de Vendas completo com PDV, estoque e financeiro.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
